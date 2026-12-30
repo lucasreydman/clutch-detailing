@@ -69,7 +69,7 @@ export function Footer() {
           <p className="text-xs text-bone/50 tracking-wide">
             Built by{" "}
             <a
-              href="https://lucasreydman.xyz"
+              href="https://lucasreydman.com"
               target="_blank"
               rel="noreferrer"
               className="text-bone/80 hover:text-bone link-underline"
